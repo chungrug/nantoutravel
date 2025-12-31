@@ -1,0 +1,37 @@
+/* p{color: #f01717ad;} */
+
+/* .textFormat {font-size:32px ;color: #00ee77;} */
+
+
+/* 雲端字體 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300&display=swap');
+
+:root,
+[data-bs-theme=light]
+{--bs-dark-rgb:148,14,45}
+/* 變更根元素大小 */
+html{font-size: 20px;}
+
+
+body{font-family: "微軟正黑體""Noto Sans TC", sans-serif;}
+
+/* 標題一級的文字大小 */
+h1{font-size: 2rem;}
+
+h2{font: size 1.8em;font-weight: 800 ;color: #102bc4;}
+/* 選取器拭類別拭類別  */
+.h2-custom-pink{font-size: 3rem;font-weight: 800;color: #e91135;}
+
+
+.text-orange{
+    color: #dd5500;
+}
+/* 自訂項目清單 */
+.listCircle{list-style-type: circle}
+
+
+/*編號清單號清單 */
+.listRoman{list-style-type: upper-roman;}
+/* 住宿資訊.取消邊框.以類別作為選取器 */
+.card-no-border{border:none}
+}
